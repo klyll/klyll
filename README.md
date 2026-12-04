@@ -11,15 +11,13 @@ AI Red Teaming and Agentic Security enthusiast with deep hands on expertise in *
   </a>
 </p>
 
-### skills
-
 <p>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=py,c,cpp,rust,go,bash,postgres,pytorch,tensorflow,linux,docker,kubernetes,aws,fastapi,redis,git&perline=14" alt="Core Skills" />
   </a>
 </p>
 
-- **core skills:** Python • C • C++ • Rust • Go • Assembly • Bash • PostgreSQL • PyTorch • TensorFlow • Linux • Docker • Kubernetes • AWS
+- **skills:** Python • C • C++ • Rust • Go • Assembly • Bash • PostgreSQL • PyTorch • TensorFlow • Linux • Docker • Kubernetes • AWS
 - **languages:** Python • C • C++ • Rust • Go • x86_64/arm64 Assembly • Bash • SQL
 - **ai red teaming & agentic security:** PyRIT • MITRE ATLAS • OWASP LLM & Agentic Top 10 • Indirect & Cross-Prompt Injection • Agentic Tool-Use • MCP Hijacking • Multi-Agent Privilege Escalation • RAG Poisoning • Embedding Attacks
 - **ml internals:** PyTorch • HuggingFace • vLLM • ONNX • CUDA • LangGraph • MCP • Vector DBs
