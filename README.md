@@ -24,6 +24,5 @@ AI Red Teaming and Agentic Security enthusiast with deep hands on expertise in *
 - **pentesting:** Active Directory/Kerberos Attacks • Cloud & IAM Exploitation • GraphQL/gRPC Exploitation • C2/Evasion • BloodHound • Nuclei • MITRE ATT&CK
 - **reverse engineering & exploit dev:** IDA Pro • Ghidra • Binary Ninja • GDB • Frida / Dynamic Instrumentation • Fuzzing • Memory Corruption • Kernel/Driver Analysis • Firmware Extraction
 - **tools:** Linux Internals • Docker • eBPF • Kubernetes Security • FastAPI • PostgreSQL • Redis • Git
-width="100%" />
   </a>
 </p>
