@@ -1,7 +1,5 @@
 <img width="1500" height="500" alt="Code_Generated_Image" src="https://github.com/user-attachments/assets/5a7e4e68-023f-4dd2-ab7e-8c7b7e4b867b" />
 <p align="center">
-  <img src="./banner.png" alt="Banner" width="100%" />
-</p>
 
 ### about
 
